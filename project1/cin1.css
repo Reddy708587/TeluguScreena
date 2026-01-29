@@ -1,0 +1,79 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#0b0f0b;
+    color:white;
+}
+
+/* Header */
+.topbar{
+    background:#fd9104;
+    color:#7cff8b;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:15px 20px;
+}
+
+.menu,.search{
+    font-size:26px;
+    cursor:pointer;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* Movie Section */
+.movie-container{
+    display:flex;
+    padding:40px;
+    gap:30px;
+}
+
+.poster img{
+    width:250px;
+    border-radius:5px;
+    box-shadow:0 0 10px rgb(245, 241, 241);
+}
+
+.details h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.year{
+    color:#8aff8a;
+    font-size:18px;
+}
+
+.genre{
+    margin:10px 0;
+    color:#ccc;
+}
+
+.info{
+    margin:6px 0;
+    color:#aaa;
+}
+
+/* Buttons */
+.buttons{
+    margin-top:20px;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+    margin-right:10px;
+}
+
